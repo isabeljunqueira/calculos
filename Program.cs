@@ -14,6 +14,12 @@ namespace Calculos
             Console.WriteLine($"4 + 2 = {Aritmetica.Somar(4, 2)}");
             Console.WriteLine($"4 - 2 = {Aritmetica.Subtrair(4, 2)}");
 
+            double t1 = Conversoes.ConverterTemperatura(Conversoes.ConversaoTemperatura.CelciusFahrenheit, 36);
+            double t2 = Conversoes.ConverterTemperatura(Conversoes.ConversaoTemperatura.FahrenheitCelcius, 100);
+
+            Console.WriteLine($"36ºCelsius = {t1}º Fahrenheit");
+            Console.WriteLine($"100ºFahrenheit = {t2}º Celsius");
+
             Console.ReadKey();
         }
     }
